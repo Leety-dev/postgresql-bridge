@@ -1,0 +1,6 @@
+psycopg[binary]
+python-dotenv
+structlog
+pydantic-settings
+rich
+typer
